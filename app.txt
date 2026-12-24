@@ -1,3 +1,1 @@
-Hello DevOps
-Learning Git snapshots
-Hyper is learning GIT
+hello from hyper
