@@ -1,0 +1,7 @@
+DEVOPS SERVER MONITORING
+
+1. Monitor CPU utilization.
+2. Monitor RAM usage.
+3. Monitor disk space.
+4. Check server uptime.
+5. Monitor running services.
