@@ -1,0 +1,7 @@
+SERVER SECURITY CHECKLIST
+
+1. Check SSH configuration.
+2. Monitor failed login attempts.
+3. Check firewall status.
+4. Review user permissions.
+5. Monitor security logs.
